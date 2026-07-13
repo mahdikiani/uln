@@ -1,0 +1,36 @@
+"""Slugs blocked for inappropriate language."""
+
+# Exact-match only (case-insensitive). Slugs use [a-zA-Z0-9_-], so entries
+# are ASCII / common latin transliterations.
+BAD_SLUGS = frozenset({
+    "ass",
+    "asshole",
+    "bastard",
+    "bitch",
+    "boob",
+    "cock",
+    "cunt",
+    "dick",
+    "fuck",
+    "fucker",
+    "fucking",
+    "jende",
+    "jendeh",
+    "koon",
+    "kos",
+    "koss",
+    "motherfucker",
+    "nazi",
+    "nigger",
+    "nigga",
+    "penis",
+    "piss",
+    "porn",
+    "pussy",
+    "shit",
+    "slut",
+    "tit",
+    "tits",
+    "vagina",
+    "whore",
+})
